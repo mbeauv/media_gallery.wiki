@@ -1,16 +1,16 @@
 The media_gallery uses a straightforward REST mechanism.  Here are a few samples:
 
-#### Creating gallery
+## Creating gallery (POST .../media_gallery/galleries)
 
+**Request**
 ```json
-Request -> POST .../media_gallery/galleries
 {
 	"gallery": {
 		"description": "an updated text for description."		
 	}
 }
 
-Response ->
+**Response**
 {
     "id": 1,
     "name": "jdoe_gallery",
