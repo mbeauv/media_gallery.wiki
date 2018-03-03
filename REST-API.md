@@ -119,13 +119,40 @@ TBD
 **Response**
 TBD
 
-### Viewing all image infos
+### Viewing all image infos (GET .../media_gallery/galleries/1/image_infos)
 
 **Request**
-TBD
+```json
+Nothing
+```
 
 **Response**
-TBD
+```json
+[
+    {
+        "id": 2,
+        "label": "this is a test",
+        "urls": {
+            "thumb": "https://gallery2018.s3.amazonaws.com/uploads/media_gallery/image_info/image/2/thumb_photofile",
+            "thumb_high": "https://gallery2018.s3.amazonaws.com/uploads/media_gallery/image_info/image/2/thumb_high_photofile",
+            "banner_square": "https://gallery2018.s3.amazonaws.com/uploads/media_gallery/image_info/image/2/banner_square_photofile",
+            "banner_main": "https://gallery2018.s3.amazonaws.com/uploads/media_gallery/image_info/image/2/banner_main_photofile",
+            "thumb_tile": "https://gallery2018.s3.amazonaws.com/uploads/media_gallery/image_info/image/2/thumb_tile_photofile"
+        }
+    },
+    {
+        "id": 1,
+        "label": "this is a test",
+        "urls": {
+            "thumb": "https://gallery2018.s3.amazonaws.com/uploads/media_gallery/image_info/image/1/thumb_photofile",
+            "thumb_high": "https://gallery2018.s3.amazonaws.com/uploads/media_gallery/image_info/image/1/thumb_high_photofile",
+            "banner_square": "https://gallery2018.s3.amazonaws.com/uploads/media_gallery/image_info/image/1/banner_square_photofile",
+            "banner_main": "https://gallery2018.s3.amazonaws.com/uploads/media_gallery/image_info/image/1/banner_main_photofile",
+            "thumb_tile": "https://gallery2018.s3.amazonaws.com/uploads/media_gallery/image_info/image/1/thumb_tile_photofile"
+        }
+    }
+]
+```
 
 ### Viewing one image info
 
