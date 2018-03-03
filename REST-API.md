@@ -14,9 +14,9 @@ The media_gallery uses a straightforward REST mechanism.  Here are a few samples
 **Response**
 ```json
 {
-  "id": 4,
-  "name": "jdoe_gallery3",
-  "description": "stores images for joe doe",
+  "id": 1,
+  "name": "jdoe_gallery",
+  "description": "stores images for john doe",
   "nbImages": 0,
   "createdAt": "2018-03-03T02:39:23.908Z"
 }
@@ -45,11 +45,14 @@ The media_gallery uses a straightforward REST mechanism.  Here are a few samples
 }
 ```
 
-#### Deleting a gallery
+### Deleting a gallery
 
+**Request (DELETE .../media_gallery/galleries/1)**
 ```json
-Request -> DELETE .../media_gallery/galleries/1
-Response -> (Standard HTTP code, basically 200 or something equivalent)
+Nothing
 ```
-
+**Response**
+```json
+Nothing
+```
 
