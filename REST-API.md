@@ -1,5 +1,7 @@
 The media_gallery uses a straightforward REST mechanism.  Here are a few samples:
 
+## Galleries
+
 ### Creating gallery
 
 **Request (POST .../media_gallery/galleries)**
@@ -90,3 +92,45 @@ Nothing
   }
 ]
 ```
+
+## Image Info
+
+### Creating an image info
+
+**Request**
+TBD
+
+**Response**
+TBD
+
+### Updating an image info
+
+**Request**
+TBD
+
+**Response**
+TBD
+
+### Deleting an image info
+
+**Request**
+TBD
+
+**Response**
+TBD
+
+### Viewing all image infos
+
+**Request**
+TBD
+
+**Response**
+TBD
+
+### Viewing one image info
+
+**Request**
+TBD
+
+**Response**
+TBD
