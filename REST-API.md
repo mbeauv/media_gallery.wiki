@@ -4,8 +4,9 @@ The media_gallery uses a straightforward REST mechanism.  Here are a few samples
 
 ### Creating gallery
 
-**Request (POST .../media_gallery/galleries)**
+**Request**
 ```json
+POST .../media_gallery/galleries
 {
   "gallery": {
     "name": "jdoe_gallery",
@@ -15,6 +16,7 @@ The media_gallery uses a straightforward REST mechanism.  Here are a few samples
 ```
 **Response**
 ```json
+200 OK
 {
   "id": 1,
   "name": "jdoe_gallery",
@@ -26,9 +28,10 @@ The media_gallery uses a straightforward REST mechanism.  Here are a few samples
 
 ### Updating a gallery
 
-**Request (PUT .../media_gallery/galleries/1)**
+**Request**
 
 ```json
+PUT .../media_gallery/galleries/1
 {
   "name": "jdoe_gallery",
   "description": "stores images for joe doe"
@@ -36,6 +39,7 @@ The media_gallery uses a straightforward REST mechanism.  Here are a few samples
 ```
 **Response**
 ```
+200 OK
 {
     "id": 1,
     "ownable_id": 1,
@@ -49,22 +53,26 @@ The media_gallery uses a straightforward REST mechanism.  Here are a few samples
 
 ### Deleting a gallery
 
-**Request (DELETE .../media_gallery/galleries/1)**
+**Request **
 ```json
-Nothing
+DELETE .../media_gallery/galleries/1
 ```
 **Response**
 ```json
-Nothing
+200 OK
 ```
 
 ### Viewing a gallery
 
-**Request (GET .../media_gallery/galleries/1)**
+**Request**
+```json
+GET .../media_gallery/galleries/1
+```
 
 **Response**
 
 ```json
+200 OK
 {
     "id": 1,
     "name": "jdoe_gallery",
@@ -76,14 +84,15 @@ Nothing
 
 ### Viewing all galleries
 
-**Request (GET .../media_gallery/galleries)**
+**Request**
 
 ```json
-Nothing
+GET .../media_gallery/galleries
 ```
 
 **Response**
 ```json
+200 OK
 [
   {
     "id": 1,
@@ -119,15 +128,16 @@ TBD
 **Response**
 TBD
 
-### Viewing all image infos (GET .../media_gallery/galleries/1/image_infos)
+### Viewing all image infos
 
 **Request**
 ```json
-Nothing
+GET .../media_gallery/galleries/1/image_infos
 ```
 
 **Response**
 ```json
+200 OK
 [
     {
         "id": 2,
