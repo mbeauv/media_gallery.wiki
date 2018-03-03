@@ -5,24 +5,24 @@ The media_gallery uses a straightforward REST mechanism.  Here are a few samples
 **Request (POST .../media_gallery/galleries)**
 ```json
 {
-	"gallery": {
-	  "name": "jdoe_gallery3",
-	  "description": "stores images for joe doe"
-	}
+  "gallery": {
+    "name": "jdoe_gallery",
+    "description": "stores images for john doe"
+  }
 }
 ```
 **Response**
 ```json
 {
-    "id": 4,
-    "name": "jdoe_gallery3",
-    "description": "stores images for joe doe",
-    "nbImages": 0,
-    "createdAt": "2018-03-03T02:39:23.908Z"
+  "id": 4,
+  "name": "jdoe_gallery3",
+  "description": "stores images for joe doe",
+  "nbImages": 0,
+  "createdAt": "2018-03-03T02:39:23.908Z"
 }
 ```
 
-#### Updating a gallery
+### Updating a gallery
 
 **Request (PUT .../media_gallery/galleries/1)**
 
