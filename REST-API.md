@@ -58,12 +58,12 @@ Nothing
 
 ### Viewing a gallery
 
-** Request (GET .../media_gallery/galleries/1)**
+**Request (GET .../media_gallery/galleries/1)**
 
-** Response **
+**Response**
 
 ### Viewing all galleries
 
-** Request (GET .../media_gallery/galleries)**
+**Request (GET .../media_gallery/galleries)**
 
-** Response **
+**Response**
