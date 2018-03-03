@@ -1,8 +1,8 @@
 The media_gallery uses a straightforward REST mechanism.  Here are a few samples:
 
-### Creating gallery (POST .../media_gallery/galleries)
+### Creating gallery
 
-**Request**
+**Request (POST .../media_gallery/galleries)**
 ```json
 {
     "gallery": {
