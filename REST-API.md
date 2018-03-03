@@ -9,8 +9,9 @@ The media_gallery uses a straightforward REST mechanism.  Here are a few samples
 		"description": "an updated text for description."		
 	}
 }
-
+```
 **Response**
+```json
 {
     "id": 1,
     "name": "jdoe_gallery",
