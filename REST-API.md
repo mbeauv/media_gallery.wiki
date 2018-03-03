@@ -66,4 +66,17 @@ Nothing
 
 **Request (GET .../media_gallery/galleries)**
 
+```json
+Nothing
+```
+
 **Response**
+```json
+[
+  {
+    "id": 1,
+    "name": "jdoe_gallery",
+    "nbImages": 2
+  }
+]
+```
