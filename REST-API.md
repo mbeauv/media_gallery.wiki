@@ -56,3 +56,14 @@ Nothing
 Nothing
 ```
 
+### Viewing a gallery
+
+** Request (GET .../media_gallery/galleries/1)**
+
+** Response **
+
+### Viewing all galleries
+
+** Request (GET .../media_gallery/galleries)**
+
+** Response **
