@@ -62,6 +62,16 @@ Nothing
 
 **Response**
 
+```json
+{
+    "id": 1,
+    "name": "jdoe_gallery",
+    "description": "stores images for joe doe",
+    "nbImages": 2,
+    "createdAt": "2018-03-02T14:13:19.805Z"
+}
+```
+
 ### Viewing all galleries
 
 **Request (GET .../media_gallery/galleries)**
