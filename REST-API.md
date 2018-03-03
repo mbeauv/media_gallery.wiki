@@ -5,9 +5,9 @@ The media_gallery uses a straightforward REST mechanism.  Here are a few samples
 **Request**
 ```json
 {
-	"gallery": {
-		"description": "an updated text for description."		
-	}
+    "gallery": {
+        "description": "an updated text for description."		
+    }
 }
 ```
 **Response**
