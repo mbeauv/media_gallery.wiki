@@ -24,14 +24,16 @@ The media_gallery uses a straightforward REST mechanism.  Here are a few samples
 
 #### Updating a gallery
 
+**Request (PUT .../media_gallery/galleries/1)**
+
 ```json
-Request -> PUT .../media_gallery/galleries/1
 {
   "name": "jdoe_gallery",
   "description": "stores images for joe doe"
 }
-
-Response ->
+```
+**Response**
+```
 {
     "id": 1,
     "ownable_id": 1,
