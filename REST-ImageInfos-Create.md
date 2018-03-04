@@ -1,6 +1,6 @@
-# Create an Image Info
+# Create an ImageInfo
 
-Create an Image Info for the authenticated User in the Gallery specified.
+Create an ImageInfo for the authenticated User in the Gallery specified.
 
 **URL** : `/media_gallery/galleries/3/image_infos`
 
