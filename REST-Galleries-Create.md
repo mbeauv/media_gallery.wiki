@@ -65,8 +65,6 @@ not already exist.
 
 ```json
 {
-    "name": [
-        "Access Denied."
-    ]
+    "message": "Access Denied"
 }
 ```
