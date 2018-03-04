@@ -51,9 +51,12 @@ not already exist.
 
 **Code** : `409 Conflict`
 
-**Content** : `{
+**Content example** 
+```json
+{
     "message": "Validation failed: Name Gallery with this name already exists."
-}}`
+}
+```
 
 ### Or
 
