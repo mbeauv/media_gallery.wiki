@@ -9,5 +9,7 @@ The media_gallery uses a straightforward REST mechanism that works on two REST r
 
 ## Image Infos
 
-TBD
-
+- [Create new ImageInfo](https://github.com/mbeauv/media_gallery/wiki/REST-ImageInfos-Create)
+- [Show all ImageInfos](https://github.com/mbeauv/media_gallery/wiki/REST-ImageInfos-Show-All)
+- [Show one ImageInfo](https://github.com/mbeauv/media_gallery/wiki/REST-ImageInfos-Show-one)
+- [Delete ImageInfo](https://github.com/mbeauv/media_gallery/wiki/REST-ImageInfos-Delete)
