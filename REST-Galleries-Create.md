@@ -16,9 +16,7 @@ not already exist.
 - name: Name of the gallery (must be unique for the user).
 - description: A description of the purpose of the gallery.
 
-
-
-**Data example** All fields must be sent.
+**Data example**
 
 ```json
 {
