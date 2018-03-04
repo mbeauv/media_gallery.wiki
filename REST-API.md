@@ -1,4 +1,4 @@
-The media_gallery uses a straightforward REST mechanism.  Here are a few samples:
+The media_gallery uses a straightforward REST mechanism that works on two REST resources (galleries and image_infos).  You can interact with both resources.
 
 ## Galleries
 
