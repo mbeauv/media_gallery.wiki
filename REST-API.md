@@ -41,13 +41,13 @@ PUT .../media_gallery/galleries/1
 ```
 200 OK
 {
-    "id": 1,
-    "ownable_id": 1,
-    "ownable_type": "User",
-    "description": "an updated text for description.",
-    "name": "jdoe_gallery",
-    "created_at": "2018-03-01T14:20:48.117Z",
-    "updated_at": "2018-03-01T14:21:38.612Z"
+  "id": 1,
+  "ownable_id": 1,
+  "ownable_type": "User",
+  "description": "an updated text for description.",
+  "name": "jdoe_gallery",
+  "created_at": "2018-03-01T14:20:48.117Z",
+  "updated_at": "2018-03-01T14:21:38.612Z"
 }
 ```
 
